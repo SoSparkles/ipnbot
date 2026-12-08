@@ -8,6 +8,7 @@ registraComandi(bot);
 
 bot.catch((err) => console.error("Errore del bot:", err.error));
 
-bot.start();
-console.log("Bot avviato.");
+bot.start({
+  onStart: () => console.log("Bot avviato."),
+});
 controllaAggiornamenti();

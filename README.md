@@ -30,7 +30,7 @@ La data della segnalazione viene aggiunta automaticamente (fuso orario italiano)
 ## Installazione
 
 ```bash
-git clone https://github.com/<tuo-utente>/<tuo-repo>.git
+git clone [https://github.com/](https://github.com/)<tuo-utente>/<tuo-repo>.git
 cd <tuo-repo>
 npm install
 ```
@@ -84,9 +84,9 @@ Se non vuoi installare Node.js, puoi usare l'eseguibile per Windows.
 
 ### Uso
 
-1. Scarica `bot.exe` dalla sezione **Releases** della repo.
+1. Scarica `bot-ipn.exe` dalla sezione **Releases** della repo.
 2. Nella stessa cartella crea un file `.env` con le variabili descritte sopra.
-3. Avvia `bot.exe`.
+3. Avvia `bot-ipn.exe`.
 
 Il token e le credenziali **non sono incluse nell'eseguibile**: ognuno usa le proprie, tramite il file `.env`.
 
@@ -96,14 +96,14 @@ Con [Bun](https://bun.sh):
 
 ```bash
 bun install
-bun build --compile --target=bun-windows-x64 src/index.js --outfile bot.exe
+bun build --compile --target=bun-windows-x64 src/index.js --outfile bot-ipn.exe
 ```
 
 Nota: l'eseguibile impacchetta il codice ma non lo protegge, e può essere estratto da chi sa come fare.
 
 ### Compilazione automatica con GitHub Actions
 
-Il workflow in `.github/workflows/release.yml` compila `bot.exe` e lo allega alla release ogni volta che pubblichi un tag di versione:
+Il workflow in `.github/workflows/release.yml` compila `bot-ipn.exe` e lo allega alla release ogni volta che pubblichi un tag di versione:
 
 ```bash
 git tag v1.0.0
@@ -125,7 +125,8 @@ src/
 ├─ config.js     # lettura e validazione delle variabili d'ambiente
 ├─ index.js      # avvio del bot
 ├─ commands.js   # comandi Telegram
-└─ sheets.js     # integrazione con Google Sheets
+├─ sheets.js     # integrazione con Google Sheets
+└─ update.js     # controllo aggiornamenti su GitHub Releases
 ```
 
 ## Sicurezza
