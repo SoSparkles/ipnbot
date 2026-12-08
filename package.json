@@ -1,0 +1,19 @@
+{
+  "name": "ipn-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram che registra le segnalazioni su Google Sheets",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
+    "grammy": "^1.30.0"
+  },
+  "license": "MIT"
+}
