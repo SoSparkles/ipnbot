@@ -57,10 +57,13 @@ Scrivi a [@BotFather](https://t.me/BotFather), usa `/newbot` e copia il token.
 
 ### 4. Variabili d'ambiente
 
-Copia il file di esempio e compilalo:
+Crea un file `.env` nella cartella principale del progetto (oppure nella stessa cartella di `bot-ipn.exe` se usi l'eseguibile) e incolla questo contenuto:
 
-```bash
-cp .env.example .env
+```env
+TELEGRAM_TOKEN=
+SHEET_ID=
+GOOGLE_CREDS_JSON=
+SHEET_NAME=Foglio1
 ```
 
 | Variabile | Descrizione |
